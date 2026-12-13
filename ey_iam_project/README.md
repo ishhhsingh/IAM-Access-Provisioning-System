@@ -70,3 +70,23 @@ This simulates selected IAM and ITSM workflows with local database records. It d
 - Maintained audit records for access changes and validated authorization and lifecycle workflows through functional tests.
 
 Adapt these bullets to accurately describe your own contributions, including use of an AI-assisted starter if relevant. Do not claim professional IAM or enterprise-tool experience.
+
+## Project Screenshots
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Administrator Dashboard
+![Admin](screenshots/admin_dashboard.png)
+
+### Employee Dashboard
+![Employee](screenshots/employee_dashboard.png)
+
+### Access Request and Approval
+![Access Request](screenshots/access_request.png)
+
+### User Lifecycle Management (JML)
+![JML](screenshots/jml.png)
+
+### Audit Logs
+![Audit Logs](screenshots/audit_logs.png)
